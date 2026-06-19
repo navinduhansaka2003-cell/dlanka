@@ -1,7 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  images: {
+    qualities: [100, 75], // Next.js එකට quality={100} හඳුන්වා දීම
+  },
 };
 
 export default nextConfig;
